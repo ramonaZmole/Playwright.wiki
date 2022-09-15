@@ -9,6 +9,7 @@
 
 ## Run tests
 In order to debug the tests, you have to have the PowerShell command open in the file where the .csproj is and run the command **dotnet test**
+ - the tests will run in headless mode
 
 ## Debug tests
 In order to debug the tests, you have to have the PowerShell command open in the file where the .csproj is and run the command
