@@ -1,5 +1,3 @@
-## Project setup
-
  1. Create a repository and an NUnit Project
  2. Add Microsoft.Playwright.NUnit package to your project
  3. Build the project 
