@@ -14,5 +14,6 @@ If you don't want to run in headless mode then you have to run the command **set
 ## Debug tests
 In order to debug the tests, you have to have the PowerShell command open in the file where the .csproj is and run the command
  **$env:PWDEBUG=1**
+
  **dotnet test**
 
